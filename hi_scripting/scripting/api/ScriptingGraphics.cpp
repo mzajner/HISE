@@ -3737,7 +3737,7 @@ void ScriptingObjects::ScriptedLookAndFeel::CSSLaf::drawBlackNote(CustomKeyboard
 
 		Rectangle<float> area(x, y, w, h);
 
-		simple_css::Animator::RenderTarget rt(c, midiNoteNumber, area.toNearestInt());
+		simple_css::Animator::RenderTarget rt(c, midiNoteNumber, area.expanded(10.0f).toNearestInt());
 		simple_css::Animator::ScopedComponentSetter st(rt);
 
 		auto kc = state->getColourForSingleKey(midiNoteNumber);
