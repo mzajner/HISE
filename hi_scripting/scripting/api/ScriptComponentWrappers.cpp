@@ -3233,7 +3233,7 @@ float ScriptedControlAudioParameter::getDefaultValue() const
 		return  jlimit<float>(0.0f, 1.0f, v);;
 	}
 
-	if (scriptProcessor.get() != nullptr && type == ControlType::Slider)
+	if (scriptProcessor.get() != nullptr)
 	{
 		const float v = range.convertTo0to1(scriptProcessor->getDefaultValue(attributeIndex));
 
